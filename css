@@ -1,0 +1,25 @@
+<html>
+    <head>
+        <title></title>  
+        <style>
+            body
+            {
+                background-color: gold;
+            }
+            p,h1
+            {
+                color: red;
+            }
+            #work
+            {
+                font-size: 30px;
+            }
+        </style> 
+    </head>
+    <body>
+    <h1 style="background-color:ghostwhite;">the sky is color</h1>
+    <p style="background-color: blueviolet;">the dog is big</p>
+    <h2 style="background-color: bisque;">the movie was good</h2>
+    <h3 id="work">the game was fun</h3>
+    </body>
+</html>
